@@ -80,3 +80,29 @@ PATCH /api/v1/reviews/{reviewId}
 ```
 DELETE /api/v1/reviews/{reviewId}
 ```
+
+## User
+#### 1. 회원 조회
+```
+GET /api/v1/users
+```
+
+#### 2. 회원 상세
+```
+GET /api/v1/users/{userId}
+```
+
+#### 3. 회원 등록 (회원 가입)
+```
+POST /api/v1/users
+```
+
+#### 4. 회원정보 수정
+```
+PATCH /api/v1/users/{userId}
+```
+
+#### 5. 회원 탈퇴
+```
+PATCH /api/v1/users/{userId}/quit
+```
